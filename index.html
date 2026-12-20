@@ -1,0 +1,1013 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#FBFAF7">
+<title>東京跨年小旅行 2026–27</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FBFAF7; --surface:#FFFFFF; --alt:#F3F1EC;
+  --ink:#1D1D1F; --ink2:#6B675F; --line:#E4E0D8;
+  --gold:#8A6D3B; --gold-soft:#F3ECDC; --gold-line:#CDB88A;
+  --r-lg:20px; --r-md:14px; --r-sm:10px;
+  --shadow:0 1px 2px rgba(29,29,31,.04),0 8px 28px rgba(29,29,31,.06);
+  --ease:cubic-bezier(.22,.61,.36,1);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px;-webkit-text-size-adjust:100%}
+body{
+  margin:0;padding-top:48px;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang TC","Noto Sans TC","Microsoft JhengHei","Helvetica Neue",sans-serif;
+  font-size:16px;line-height:1.7;font-weight:400;letter-spacing:.01em;
+  -webkit-font-smoothing:antialiased;
+}
+[hidden]{display:none!important}
+a{color:inherit}
+h1,h2,h3,h4,p{margin:0}
+button,input{font:inherit;color:inherit;letter-spacing:inherit}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radius:8px}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+section{padding:84px 0 0}
+section#home{padding:0}
+
+/* ---------- nav ---------- */
+.top{
+  position:fixed;top:0;left:0;right:0;z-index:50;height:48px;
+  background:rgba(251,250,247,.82);
+  -webkit-backdrop-filter:saturate(180%) blur(18px);backdrop-filter:saturate(180%) blur(18px);
+  border-bottom:1px solid var(--line);
+}
+.top .scroller{display:flex;gap:2px;overflow-x:auto;height:100%;align-items:center;padding:0 10px;max-width:760px;margin:0 auto;scrollbar-width:none}
+.top .scroller::-webkit-scrollbar{display:none}
+.top a{
+  flex:none;position:relative;padding:0 13px;line-height:48px;font-size:14px;color:var(--ink2);
+  text-decoration:none;transition:color .25s var(--ease);
+}
+.top a::after{content:"";position:absolute;left:13px;right:13px;bottom:9px;height:1.5px;background:var(--gold);opacity:0;transition:opacity .25s var(--ease)}
+.top a:hover{color:var(--ink)}
+.top a[aria-current="true"]{color:var(--ink);font-weight:500}
+.top a[aria-current="true"]::after{opacity:1}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;display:flex;flex-direction:column;justify-content:flex-end;
+  min-height:min(88svh,780px);background:#2A2825;color:#fff;overflow:hidden;
+}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:46% 50%}
+.hero .ph2{opacity:0;animation:xfade 30s ease-in-out infinite alternate}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(to top,rgba(18,17,16,.78) 0%,rgba(18,17,16,.34) 48%,rgba(18,17,16,.22) 100%);
+}
+.hero-inner{position:relative;z-index:1;width:100%;max-width:760px;margin:0 auto;padding:0 20px 40px}
+.hero h1{font-size:clamp(42px,10vw,72px);line-height:1.12;font-weight:600;letter-spacing:.02em}
+.hero .sub{margin-top:14px;font-size:clamp(17px,3.6vw,21px);font-weight:300;letter-spacing:.06em;opacity:.92}
+.hero .facts,.hero .places{display:flex;flex-wrap:wrap;gap:2px 20px;margin-top:6px;font-size:15px;font-weight:300;opacity:.82}
+.hero .places{margin-top:2px}
+.cd-label{margin-top:34px;font-size:14px;font-weight:400;opacity:.85}
+.cd{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1px;margin-top:10px;overflow:hidden;
+  border-radius:18px;background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.22);
+}
+.cd div{background:rgba(24,22,20,.34);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);padding:12px 4px 10px;text-align:center}
+.cd b{display:block;font-size:clamp(28px,7vw,38px);line-height:1.15;font-weight:300;font-variant-numeric:tabular-nums}
+.cd span{display:block;font-size:12.5px;opacity:.78}
+.cd-msg{
+  margin-top:10px;padding:14px 18px;border-radius:18px;font-weight:500;
+  background:rgba(24,22,20,.38);border:1px solid rgba(255,255,255,.22);
+  -webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);
+}
+.hero-inner>*{animation:fadeUp .9s var(--ease) backwards}
+.hero-inner>*:nth-child(1){animation-delay:.1s}.hero-inner>*:nth-child(2){animation-delay:.2s}
+.hero-inner>*:nth-child(3){animation-delay:.3s}.hero-inner>*:nth-child(4){animation-delay:.38s}
+.hero-inner>*:nth-child(5){animation-delay:.5s}.hero-inner>*:nth-child(6){animation-delay:.6s}
+
+/* ---------- section titles ---------- */
+.h2{font-size:clamp(30px,6vw,40px);font-weight:600;letter-spacing:.01em;line-height:1.25;margin-bottom:28px}
+
+/* ---------- flights ---------- */
+.flights{display:grid;gap:16px}
+@media (min-width:720px){.flights{grid-template-columns:1fr 1fr}}
+.flight{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);box-shadow:var(--shadow);overflow:hidden}
+.f-head{display:flex;justify-content:space-between;align-items:center;padding:18px 22px 0;font-size:14px;font-weight:500;color:var(--ink2)}
+.tag-ok{display:inline-flex;align-items:center;gap:6px;font-weight:400}
+.tag-ok::before{content:"";width:6px;height:6px;border-radius:50%;background:#6F8E6B}
+.f-body{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px;padding:18px 22px 22px}
+.f-pt b{display:block;font-size:clamp(30px,8vw,36px);line-height:1.2;font-weight:300;font-variant-numeric:tabular-nums;letter-spacing:-.005em}
+.f-pt span{display:block;font-size:13.5px;line-height:1.5;color:var(--ink2)}
+.f-pt.r{text-align:right}
+.f-mid{text-align:center;font-size:12px;line-height:1.4;color:var(--ink2)}
+.f-mid svg{display:block;width:64px;height:18px;margin:0 auto 4px}
+.f-foot{display:flex;flex-wrap:wrap;gap:2px 18px;padding:14px 22px 18px;border-top:1px solid var(--line);font-size:14px;color:var(--ink2)}
+.f-foot b{font-weight:500;color:var(--ink);margin-right:6px}
+
+/* ---------- day tabs ---------- */
+.days{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 14px;margin:0 -2px;scroll-snap-type:x proximity;scrollbar-width:none}
+.days::-webkit-scrollbar{display:none}
+.dchip{
+  flex:none;min-width:62px;padding:8px 10px;border:1px solid var(--line);border-radius:var(--r-md);
+  background:var(--surface);color:var(--ink);text-align:center;cursor:pointer;scroll-snap-align:center;line-height:1.3;
+  transition:background .25s var(--ease),color .25s var(--ease),border-color .25s var(--ease);
+}
+.dchip .d{display:block;font-weight:600;font-size:17px;font-variant-numeric:tabular-nums}
+.dchip .w{display:block;font-size:12px;color:var(--ink2);transition:color .25s var(--ease)}
+.dchip:hover{border-color:var(--ink2)}
+.dchip[aria-selected="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.dchip[aria-selected="true"] .w{color:rgba(255,255,255,.72)}
+.legend{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 28px}
+
+/* ---------- tags ---------- */
+.tag{display:inline-flex;align-items:center;gap:6px;border-radius:8px;padding:1px 10px;font-size:12.5px;line-height:1.65;background:var(--alt);color:var(--ink)}
+.tl .tag::before,.legend .tag::before{content:"";flex:none;width:6px;height:6px;border-radius:50%;background:var(--dot,#9B968D)}
+.tg-t{--dot:#6F8596}.tg-x{--dot:#A5685B}.tg-b{--dot:#B39656}.tg-w{--dot:#7F9279}.tg-o{--dot:#9B968D}
+
+/* ---------- day panel ---------- */
+.panel{touch-action:pan-y}
+.panel.pop{animation:fadeUp .45s var(--ease)}
+.p-head{padding:0 0 18px}
+.p-head h3{font-size:clamp(24px,5vw,30px);line-height:1.3;font-weight:600;letter-spacing:.01em}
+.p-head h3 small{display:block;font-size:14px;font-weight:500;color:var(--gold);letter-spacing:.06em;margin-bottom:6px}
+.p-head p{margin-top:8px;font-size:15.5px;color:var(--ink2)}
+.tl{list-style:none;margin:0;padding:6px 0 0}
+.ev{position:relative;display:grid;grid-template-columns:52px minmax(0,1fr);column-gap:26px;padding-bottom:14px}
+.ev::before{content:"";position:absolute;left:65px;top:18px;bottom:-6px;width:1px;background:var(--line)}
+.ev:last-child::before{display:none}
+.ev::after{content:"";position:absolute;left:61px;top:15px;width:9px;height:9px;border-radius:50%;background:var(--bg);border:1.5px solid #A19C92}
+.ev.must::after{background:var(--gold);border-color:var(--gold)}
+.ev .t{text-align:right;font-weight:500;font-size:14px;line-height:1.7;padding-top:11px;color:var(--ink2);font-variant-numeric:tabular-nums}
+.ev.must .t{color:var(--ink)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);padding:12px 16px 14px}
+.ev.must .card{border-color:var(--gold-line);background:#FFFDF8}
+.card h4{font-size:17px;line-height:1.45;font-weight:600}
+.card p{margin-top:4px;font-size:15px;line-height:1.7;color:var(--ink2)}
+
+.copy{display:inline-flex;align-items:center;gap:8px;margin-top:6px;max-width:100%;padding:3px 6px 3px 10px;border:1px solid var(--line);border-radius:8px;background:var(--alt);color:var(--ink);font:inherit;font-size:13.5px;line-height:1.6;cursor:pointer;text-align:left;-webkit-tap-highlight-color:transparent}
+.copy .q{overflow-wrap:anywhere;user-select:text;-webkit-user-select:text}
+.copy .cp{flex:none;padding:0 8px;border-radius:6px;background:var(--surface);color:var(--gold);font-size:12px;font-weight:600;line-height:1.7}
+.copy:active{background:var(--gold-soft)}
+.copy.done .cp{background:var(--gold);color:#fff}
+.copy:focus-visible,.cnote summary:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.copy.mini{margin:0 0 0 10px;padding:0 4px;border:0;background:transparent;vertical-align:middle}
+.copy.mini .cp{background:var(--gold-soft)}
+.cnote{margin-top:12px;border:1px solid var(--gold);border-radius:12px;background:#FFFDF8;color:var(--ink)}
+.cnote summary{display:flex;align-items:center;gap:10px;min-height:44px;padding:8px 14px;cursor:pointer;list-style:none;color:var(--gold);font-weight:600;font-size:14.5px;-webkit-tap-highlight-color:transparent}
+.cnote summary::-webkit-details-marker{display:none}
+.cnote .ni{flex:none;display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:50%;background:var(--gold);color:#fff;font-size:12px;font-weight:700;font-style:italic;font-family:Georgia,serif}
+.cnote .nt{flex:1}
+.cnote .chev{flex:none;width:9px;height:9px;border-right:2px solid var(--gold);border-bottom:2px solid var(--gold);transform:rotate(45deg) translateY(-2px);transition:transform .25s var(--ease)}
+.cnote[open] .chev{transform:rotate(-135deg) translateY(-2px)}
+.cnote ol{margin:0;padding:2px 14px 12px 36px;font-size:14.5px;line-height:1.7;color:var(--ink2)}
+.cnote li{margin:5px 0;padding-left:2px}
+.cnote li::marker{color:var(--gold);font-weight:600}
+.cnote ul.more-l{list-style:none;margin:0;padding:2px 14px 10px}
+.cnote .more-l li{margin:0;padding:10px 0;border-top:1px solid var(--line)}
+.cnote .more-l li:first-child{border-top:0}
+.more-l b{display:block;font-size:15px;color:var(--ink);font-weight:600}
+.more-l .copy{margin:4px 0 0}
+.more-l span.d{display:block;margin-top:4px;font-size:14px;line-height:1.65;color:var(--ink2)}
+.gmap{padding:2px 12px 14px;min-width:0}
+.card,.cnote{min-width:0;max-width:100%}
+.gmap svg{display:block;width:100%;max-width:420px;height:auto;margin:6px auto 0}
+.gmap .gnote{margin-top:10px;font-size:13px;line-height:1.65;color:var(--ink2)}
+.glist{columns:1;list-style:none;margin:10px 0 0;padding:0;font-size:13.5px;line-height:1.5;color:var(--ink)}
+.glist li{break-inside:avoid;margin:5px 0;display:flex;gap:6px;align-items:flex-start}
+.glist i{flex:none;display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:50%;background:var(--gold);color:#fff;font-style:normal;font-size:11px;font-weight:700;margin-top:1px}
+@media (prefers-reduced-motion:reduce){.cnote .chev{transition:none}}
+.card .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.must-badge{display:inline-block;margin-bottom:6px;padding:0 8px;border-radius:6px;background:var(--gold-soft);color:var(--gold);font-size:12px;font-weight:600;line-height:1.7;letter-spacing:.08em}
+.ev.food .card h4{font-weight:600}
+.ev.food .card>p{margin:4px 0 0;font-size:14px;line-height:1.65;color:var(--ink2)}
+.food-l{list-style:none;margin:10px 0 0;padding:0}
+.food-l li{padding:10px 0;border-top:1px solid var(--line)}
+.food-l li:first-child{border-top:0;padding-top:2px}
+.food-l .n{display:block;font-size:15px;font-weight:600;color:var(--ink)}
+.food-l .copy{margin:4px 0 0}
+.food-l .d{display:block;margin-top:4px;font-size:14px;line-height:1.65;color:var(--ink2)}
+.food-l li.grp{border-top:0;padding:12px 0 2px;font-size:13px;font-weight:600;color:var(--gold)}
+.fb{display:inline-block;margin-left:8px;padding:0 8px;border-radius:6px;background:var(--gold-soft);color:var(--gold);font-size:12px;font-weight:600;line-height:1.7;vertical-align:middle;letter-spacing:.04em}
+.fb-must{background:var(--gold);color:#fff}
+.ev.meal .card{background:transparent;border:1px dashed var(--gold-line)}
+.ev.meal h4{font-weight:500;color:var(--ink2)}
+.todo-badge{display:inline-block;margin-left:8px;padding:0 8px;border-radius:6px;background:var(--gold-soft);color:var(--gold);font-size:12px;font-weight:600;line-height:1.7;vertical-align:middle;text-decoration:none;letter-spacing:.04em}
+a.todo-badge:hover{background:#EBDFC4}
+.tip{margin:10px 0 0;border-radius:var(--r-md);padding:14px 18px;background:var(--alt);font-size:14.5px;line-height:1.75;color:var(--ink2)}
+.tip b{font-weight:600;color:var(--ink);margin-right:8px}
+.panel.pop .ev{animation:fadeUp .5s var(--ease) backwards}
+.panel.pop .ev:nth-child(1){animation-delay:.03s}.panel.pop .ev:nth-child(2){animation-delay:.07s}
+.panel.pop .ev:nth-child(3){animation-delay:.11s}.panel.pop .ev:nth-child(4){animation-delay:.15s}
+.panel.pop .ev:nth-child(5){animation-delay:.19s}.panel.pop .ev:nth-child(6){animation-delay:.23s}
+.panel.pop .ev:nth-child(7){animation-delay:.27s}.panel.pop .ev:nth-child(n+8){animation-delay:.3s}
+.day-nav{display:flex;justify-content:space-between;gap:10px;margin-top:22px}
+.btn{
+  border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:9px 22px;font-weight:500;font-size:15px;cursor:pointer;
+  transition:border-color .25s var(--ease),background .25s var(--ease);
+}
+.btn:hover:not([disabled]){border-color:var(--ink2)}
+.btn:active:not([disabled]){background:var(--alt)}
+.btn[disabled]{opacity:.35;cursor:default}
+
+/* ---------- checklists ---------- */
+.group{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);padding:8px 20px 4px;margin-bottom:16px}
+.group h3{font-size:17px;font-weight:600;line-height:1.5;padding:12px 0 6px}
+.chk{display:flex;align-items:flex-start;gap:14px;padding:13px 0;cursor:pointer;border-top:1px solid var(--line)}
+.chk:first-of-type{border-top:0}
+.chk input{position:absolute;opacity:0;width:1px;height:1px}
+.box{flex:none;width:22px;height:22px;margin-top:2px;border:1.5px solid #B9B4AA;border-radius:50%;background:var(--surface);position:relative;transition:background .25s var(--ease),border-color .25s var(--ease)}
+.box::after{content:"";position:absolute;left:6.5px;top:2.5px;width:5px;height:10px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg);opacity:0;transition:opacity .2s var(--ease)}
+.chk input:checked + .box{background:var(--ink);border-color:var(--ink)}
+.chk input:checked + .box::after{opacity:1}
+.chk input:focus-visible + .box{outline:2px solid var(--ink);outline-offset:3px}
+.chk .txt{flex:1;line-height:1.6;padding-top:1px;transition:color .25s var(--ease)}
+.chk .txt small{display:block;font-size:13px;line-height:1.55;color:var(--ink2)}
+.chk input:checked ~ .txt{color:var(--ink2);text-decoration:line-through;text-decoration-thickness:1px}
+.chk .when{flex:none;margin-top:2px;background:none;padding:0;font-size:13px;color:var(--gold);font-variant-numeric:tabular-nums}
+.prog{margin:0 0 22px}
+.prog-top{display:flex;justify-content:space-between;font-size:14px;color:var(--ink2);margin-bottom:8px}
+.prog-top span:last-child{color:var(--ink);font-weight:500;font-variant-numeric:tabular-nums}
+.bar{height:4px;border-radius:4px;overflow:hidden;background:var(--line)}
+.bar i{display:block;height:100%;width:0;background:var(--ink);border-radius:4px;transition:width .6s var(--ease)}
+.note{font-size:15px;color:var(--ink2);margin:-8px 0 22px}
+
+/* ---------- stay ---------- */
+.stay{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);box-shadow:var(--shadow);margin-bottom:16px;overflow:hidden}
+.s-head{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:20px 22px 0}
+.s-head h3{font-size:22px;font-weight:600;line-height:1.4}
+.s-badge{display:none;padding:0 8px;border-radius:6px;background:var(--gold-soft);color:var(--gold);font-weight:600;font-size:12px;line-height:1.7;letter-spacing:.04em}
+.stay.missing .s-badge{display:inline-block}
+.s-nights{padding:12px 22px 0;display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:14px;color:var(--ink2)}
+.s-nights b{font-weight:500;margin-right:4px}
+.s-nights .tag{font-variant-numeric:tabular-nums}
+.s-note{padding:10px 22px 0;font-size:14px;color:var(--ink2)}
+.fields{display:grid;gap:14px;padding:18px 22px 22px}
+@media (min-width:640px){.fields{grid-template-columns:1fr 1fr}.fld:nth-child(-n+2){grid-column:1/-1}}
+.fld label{display:block;font-size:12.5px;font-weight:500;line-height:1.5;color:var(--ink2);margin-bottom:5px}
+.fld input{
+  width:100%;border:1px solid var(--line);border-radius:var(--r-sm);padding:10px 14px;background:var(--bg);font-size:16px;line-height:1.5;
+  transition:border-color .2s var(--ease),background .2s var(--ease);
+}
+.fld input:focus{outline:0;border-color:var(--ink);background:var(--surface)}
+.fld input::placeholder{color:var(--gold);opacity:.8}
+.fld input:placeholder-shown{border-style:dashed;border-color:var(--gold-line);background:#FCF8EE}
+
+/* ---------- footer ---------- */
+footer{padding:84px 20px 64px;text-align:center;font-size:14px;color:var(--ink2)}
+footer p+p{margin-top:6px;font-size:12.5px;opacity:.8}
+
+
+/* ---------- pages ---------- */
+.page:not([hidden]){animation:fadeUp .4s var(--ease)}
+#page-prep>main>section:first-child{padding-top:48px}
+.top .subnav{display:contents}
+.top .sep{flex:none;width:1px;height:16px;background:var(--line);margin:0 8px}
+.hero.compact{min-height:min(44svh,360px)}
+.hero.compact h1{font-size:clamp(32px,8vw,48px)}
+.s-head h3 small{margin-left:10px;font-size:15px;font-weight:500;color:var(--gold)}
+.s-hint{padding:12px 22px 0;font-size:13.5px;color:var(--ink2)}
+.stay:not(.missing) .s-hint{display:none}
+.stay.day{margin-top:26px}
+
+/* ---------- animations ---------- */
+@keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes xfade{0%,35%{opacity:0}65%,100%{opacity:1}}
+
+@media (min-width:560px){
+  .ev{grid-template-columns:60px minmax(0,1fr)}
+  .ev::before{left:73px}.ev::after{left:69px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+</head>
+<body>
+
+<!-- ======== nav ======== -->
+<nav class="top" aria-label="頁面選單">
+  <div class="scroller" id="navScroller">
+    <a href="#trip" data-page="trip">行程</a>
+    <a href="#prep" data-page="prep">準備</a>
+    <span class="subnav" id="subnav" hidden>
+      <i class="sep" aria-hidden="true"></i>
+      <a href="#flights" data-s="flights">航班</a>
+      <a href="#todo" data-s="todo">待辦</a>
+      <a href="#precheck" data-s="precheck">出發前</a>
+      <a href="#pack" data-s="pack">行李</a>
+    </span>
+  </div>
+</nav>
+
+<div class="page" id="page-trip">
+<!-- ======== HOME ======== -->
+<section id="home">
+  <div class="hero">
+    <img class="ph1" src="data:image/jpeg;base64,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" alt="富士山與行駛中的新幹線" decoding="async">
+    <div class="hero-inner">
+      <h1>東京跨年小旅行</h1>
+      <p class="sub">2026.12.25 到 2027.1.3</p>
+      <p class="facts"><span>10 天 9 夜</span><span>2 位旅客</span></p>
+      <p class="places"><span>東京</span><span>鎌倉</span><span>江之島</span><span>草津</span><span>輕井澤</span></p>
+      <div id="cdWrap">
+        <p class="cd-label" id="cdLabel">距離出發還有</p>
+        <div class="cd" id="cd" aria-hidden="true">
+          <div><b id="cdD">0</b><span>天</span></div>
+          <div><b id="cdH">0</b><span>小時</span></div>
+          <div><b id="cdM">0</b><span>分鐘</span></div>
+          <div><b id="cdS">0</b><span>秒</span></div>
+        </div>
+        <p class="cd-msg" id="cdMsg" hidden></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<main class="wrap">
+<!-- ======== ITINERARY ======== -->
+<section id="itinerary">
+  <h2 class="h2">每日行程</h2>
+  <div class="days" id="days" role="tablist" aria-label="選擇日期"></div>
+  <div class="legend" aria-label="交通方式說明">
+    <span class="tag tg-t">電車、地鐵</span><span class="tag tg-x">新幹線、特急</span><span class="tag tg-b">巴士</span><span class="tag tg-w">步行</span><span class="tag tg-o">飛機、租車、計程車</span>
+  </div>
+  <div id="panel" class="panel" role="tabpanel" aria-live="polite"></div>
+  <div class="day-nav">
+    <button class="btn" id="prevDay" type="button">前一天</button>
+    <button class="btn" id="nextDay" type="button">後一天</button>
+  </div>
+</section>
+
+</main>
+</div>
+
+<div class="page" id="page-prep" hidden>
+<main class="wrap">
+<!-- ======== FLIGHTS ======== -->
+<section id="flights">
+  <h2 class="h2">航班</h2>
+  <div class="flights">
+    <article class="flight">
+      <div class="f-head"><span>去程　12/25（五）</span><span class="tag-ok">已確認</span></div>
+      <div class="f-body">
+        <div class="f-pt"><b>12:50</b><span>桃園 TPE</span><span>GMT+8</span></div>
+        <div class="f-mid">
+          <svg viewBox="0 0 64 18" aria-hidden="true"><path d="M2 9H62" stroke="#C9C4BA" stroke-width="1"/><path d="M42 9L26 3.5 29.4 9 26 14.5z" fill="#1D1D1F"/></svg>
+          3 小時 5 分
+        </div>
+        <div class="f-pt r"><b>16:55</b><span>東京成田 NRT</span><span>GMT+9</span></div>
+      </div>
+      <div class="f-foot"><span><b>航班</b>捷星 Jetstar　GK 14</span><span><b>訂單</b>1 筆，2 位旅客</span></div>
+    </article>
+    <article class="flight">
+      <div class="f-head"><span>回程　1/3（日）</span><span class="tag-ok">已確認</span></div>
+      <div class="f-body">
+        <div class="f-pt"><b>11:25</b><span>東京成田 NRT</span><span>GMT+9</span></div>
+        <div class="f-mid">
+          <svg viewBox="0 0 64 18" aria-hidden="true"><path d="M2 9H62" stroke="#C9C4BA" stroke-width="1"/><path d="M42 9L26 3.5 29.4 9 26 14.5z" fill="#1D1D1F"/></svg>
+          3 小時 20 分
+        </div>
+        <div class="f-pt r"><b>14:45</b><span>桃園 TPE</span><span>GMT+8</span></div>
+      </div>
+      <div class="f-foot"><span><b>航班</b>台灣虎航 Tigerair　IT 201</span><span><b>訂單</b>1 筆，2 位旅客</span></div>
+    </article>
+  </div>
+</section>
+
+<!-- ======== TODO ======== -->
+<section id="todo">
+  <h2 class="h2">待辦清單</h2>
+  <div class="prog">
+    <div class="prog-top"><span>完成進度</span><span id="todoCount">0 / 0</span></div>
+    <div class="bar"><i id="todoBar" style="width:0%"></i></div>
+  </div>
+  <div id="todoGroups"></div>
+</section>
+
+<!-- ======== PREP ======== -->
+<section id="precheck">
+  <h2 class="h2">出發前清單</h2>
+  <div id="prepGroups"></div>
+</section>
+
+<!-- ======== PACK ======== -->
+<section id="pack">
+  <h2 class="h2">行李清單</h2>
+  <div class="prog">
+    <div class="prog-top"><span>打包進度</span><span id="packCount">0 / 0</span></div>
+    <div class="bar"><i id="packBar" style="width:0%"></i></div>
+  </div>
+  <p class="note">12 月底到 1 月初，東京約 2 到 10 度，草津與輕井澤會更冷，請以洋蔥式穿搭為主。日本電壓 100V，插頭形狀與台灣相同，手機與相機充電器通常可直接使用。</p>
+  <div id="packGroups"></div>
+</section>
+
+</main>
+</div>
+
+<footer>
+  <p>旅途平安，玩得開心</p>
+</footer>
+
+<script>
+/* ================= data ================= */
+const DAYS=[
+{"date":"2026-12-25","d":"12/25","w":"五","name":"抵達東京，聖誕點燈夜","sum":"傍晚落地，入住藏前一帶後出發去六本木，趕上聖誕點燈的最後一晚。","items":[
+  {"t":"12:50","title":"桃園機場","desc":"捷星 GK 14 起飛，飛行約 3 小時 5 分。","tags":[["o","飛機 GK 14"]]},
+  {"t":"16:55","title":"成田機場第 3 航廈","q":"成田国際空港 第3ターミナル","desc":"入境、領行李，預留約 1 小時 15 分。第 3 航廈沒有車站，要走到第 2 航廈地下的「空港第2ビル」站，步行約 13 分鐘，或搭免費接駁巴士約 6 分鐘。","tags":[["w","步行 約 13 分"],["t","免費接駁巴士 約 6 分"]]},
+  {"t":"18:30","title":"京成 Skyliner","desc":"成田機場到京成上野站。12/25 單程 e-ticket 已訂，臉部辨識也已登記。Skyliner 全車對號座，沒有票不能上車。","notes":["到有「Face Check in Go」的閘門，面對螢幕刷臉。官網沒寫成田機場站有沒有這種閘門，找不到就改走取票（見第 4 點）。","只有一個人登記了臉，另一位要緊跟著一起通過閘門，不要分開刷。","通過後，售票機會印出兩個人的乘車票，票上有班次與座位。刷臉搭的是最近一班。","想指定班次或座位，改走取票：到京成取票櫃台出示 e-ticket 的 QR code，說出想搭的時間；特急券售票機則按「Code Exchange」掃 QR code。","只能搭 Skyliner，不能搭 Morning Liner 或 Evening Liner。到上野下車時，把票交給有人值守的閘門人員，自動閘門刷不過。"],"tags":[["x","Skyliner 約 41 分"]]},
+  {"t":"19:30","title":"HYGGE Shin Okachimachi","q":"HYGGE Shin Okachimachi","desc":"從上野搭計程車約 10 分鐘最省力，也可搭銀座線到田原町再步行。放好行李就出門。","tags":[["o","計程車 約 10 分"]],"stay":true},
+  {"t":"20:15","title":"六本木新城","q":"六本木ヒルズ","desc":"けやき坂點燈至 22:00，聖誕市集 21:00 結束要先逛，毛利庭園點燈至 23:00。","tags":[["t","大江戶線直達 約 20 分"]],"must":true},
+  {"meal":"晚餐","t":"用餐"},
+  {"t":"21:15","title":"Tokyo Midtown","q":"東京ミッドタウン","desc":"庭園點燈至 23:00，免費入場。","tags":[["w","步行 約 10 到 15 分"]]},
+  {"t":"22:30","title":"東京鐵塔","q":"東京タワー","desc":"從六本木搭大江戶線到赤羽橋站，再走到鐵塔腳下看點燈。看完從赤羽橋搭大江戶線到新御徒町，約 20 分，再走回住宿。","tags":[["t","大江戶線 2 站"],["w","步行 約 5 分"]],"must":true}
+ ],"tip":"點燈時間以官網為準；航班延誤就搭最近一班 Skyliner。"},
+{"date":"2026-12-26","d":"12/26","w":"六","name":"teamLab 與台場煙火","sum":"上午看 teamLab，中午到台場吃飯逛街，傍晚在海濱公園等 19:00 煙火；明天要開車，早點回去休息。","items":[
+  {"t":"11:00","title":"teamLab Planets","q":"チームラボプラネッツ TOKYO","desc":"已訂 11:00 到 11:30 入場，逛約 1.5 到 2 小時。部分展區要赤腳涉水，褲管要能捲到膝蓋，穿好脫的鞋。","tags":[["t","10:00 從住宿出發，地鐵加百合海鷗號 約 40 分"],["w","新豐洲站步行 約 1 分"]],"must":true},
+  {"meal":"午餐","t":"13:30","hint":"田中蕎麥麵店在 DiverCity 2 樓，燒肉在 AQUA CITY 6 樓，挑一家。","food":[["田中蕎麥麵店 DiverCity","中華そば専門 田中そば店 ダイバーシティ","DiverCity Tokyo 2 樓的拉麵店。"],["Garuva 燒肉","焼肉ガルーバ アクアシティお台場","AQUA CITY 6 樓的景觀燒肉餐廳，可以現場排。"]]},
+  {"t":"14:15","title":"DiverCity Tokyo Plaza","q":"ダイバーシティ東京 プラザ","desc":"台場的大型購物商場，逛街、吃飯都方便。","tags":[["t","13:00 離開 teamLab，搭百合海鷗號 約 12 分"]]},
+  {"t":"15:15","title":"AQUA City ODAIBA","q":"アクアシティお台場","desc":"與 DiverCity、DECKS 同在台場，步行就能串起來，店家與餐廳選擇多。","tags":[["w","步行"]]},
+  {"meal":"下午茶","t":"15:50","hint":"逛累了就坐下來休息。","food":[["bills 台場","bills お台場","台場的下午茶選擇。"]]},
+  {"t":"16:15","title":"DECKS Tokyo Beach","q":"デックス東京ビーチ","desc":"面海的商場，就在海濱公園旁，逛完直接走過去。","tags":[["w","步行"]]},
+  {"meal":"晚餐","t":"17:00","hint":"午餐沒吃的那家，晚餐去吃。","food":[["Garuva 燒肉","焼肉ガルーバ アクアシティお台場","AQUA CITY 6 樓的景觀燒肉餐廳，可以現場排。"],["田中蕎麥麵店 DiverCity","中華そば専門 田中そば店 ダイバーシティ","DiverCity Tokyo 2 樓的拉麵店。"]]},
+  {"t":"18:00","title":"台場海濱公園","q":"お台場海浜公園","desc":"18:00 先到海邊佔位，19:00 看台場彩虹煙火。等待時可以看自由女神像、彩虹大橋與東京灣夜景。","notes":["煙火 19:00 開始，約 5 分鐘、約 1,300 發，免費。","煙火在自由女神像外海施放，沒有劃位，站在面海的位置就看得到。","遇惡劣天氣會中止，不會補辦，出發前先看主辦公告。","煙火剛結束時百合海鷗號很擠，可以先在台場走走再回。"],"more":[["自由女神像","お台場 自由の女神像","在海濱公園內，與彩虹大橋同框拍照。"],["彩虹大橋","レインボーブリッジ","從海濱公園就能看到，晚上亮燈。"],["台場海濱步道","お台場海浜公園 遊歩道","沿著海岸散步，邊等煙火。"],["東京水上巴士","東京水上バス","從台場搭船看水岸夜景，營運日與班次出發前要查。"]],"tags":[["w","從 DECKS 步行 約 5 分"]],"must":true}
+ ],"tip":"明天要開 3 小時以上的車，今天不要太晚睡。台場晚上海風大，外套要穿厚一點。回程搭百合海鷗號到新橋，轉淺草線到藏前，約 45 分。"},
+{"date":"2026-12-27","d":"12/27","w":"日","name":"租車前往草津","sum":"一早在上野取車，開到草津逛湯畑，晚上入住溫泉旅館。","items":[
+  {"t":"08:30","title":"Nippon Rent-A-Car 上野站前","q":"ニッポンレンタカー 上野駅前営業所","desc":"已訂 12/27 08:30 取車，12/28 20:00 前同店還車。從 JR 上野站淺草口沿昭和通步行約 3 分，地址是東京都台東區東上野 4-3-8。取車後走關越道到草津，約 3.5 到 4 小時，中途找服務區休息一次。","notes":["取車要帶：護照、台灣駕照與日文譯本、樂天的訂單畫面。","店家營業時間是 08:00 到 20:00，每天一樣。","草津、輕井澤冬天會結冰：請櫃台確認車子有雪胎，沒有的話現場加購或換車，也問一下要不要帶防滑鏈。","高速公路靠 ETC：車上有 ETC 車載器，ETC 卡要不要另外租，取車時一起問。","出發前把導航設到草津湯畑，並查當天關越道與草津一帶的路況。"],"tags":[["w","從 JR 上野站淺草口步行 約 3 分"],["o","開車 約 3.5 到 4 小時"]],"must":true},
+  {"meal":"午餐","t":"12:30"},
+  {"t":"13:30","title":"湯畑","q":"湯畑","desc":"草津溫泉的象徵，木製湯槽裡熱水冒著白煙。","tags":[["w","步行"]],"must":true},
+  {"t":"14:30","title":"熱乃湯","q":"熱乃湯","desc":"看湯揉表演，有固定場次，建議先查當天時刻。","tags":[["w","步行"]]},
+  {"t":"15:00","title":"西之河原公園","q":"西の河原公園","desc":"沿著溫泉街散步，走到河原的露天溫泉公園，記得帶外套。","tags":[["w","步行 約 10 分"]]},
+  {"t":"16:00","title":"草津穴守稻荷神社","q":"草津穴守稲荷神社","desc":"散步時順路參拜。","tags":[["w","步行"]]},
+  {"t":"17:00","title":"Kusatsu Onsen Yubatake Sensui 湯畑泉水","q":"Kusatsu Onsen Yubatake Sensui","desc":"入住時間 15:00 到 22:00，房間有露天風呂與廚房，先去泡湯放鬆。","stay":true},
+  {"meal":"晚餐","t":"用餐"},
+  {"t":"19:30","title":"湯畑","q":"湯畑","desc":"晚餐後散步回湯畑，看夜晚的湯煙。","tags":[["w","步行"]]}
+ ],"tip":"草津與輕井澤冬天會積雪結冰：取車時一定要請 Nippon 確認車子有雪胎，沒有就加購或換車；開慢一點，車距拉長，早晚特別小心。"},
+{"date":"2026-12-28","d":"12/28","w":"一","name":"輕井澤，傍晚回東京（偏趕）","sum":"09:30 從草津出發，11:00 到輕井澤，7 個點加午餐排到 15:45，16:00 出發，晚上還車後回森下。這天偏趕。","items":[
+  {"t":"11:00","title":"榆樹街","q":"ハルニレテラス","desc":"星野區的森林小鎮，店家散落在林間，先在這裡停車。","tags":[["o","09:30 從草津出發（退房 10:00 前），開車 約 1.5 小時"]],"notes":["這天排了 7 個點加一餐午餐，從 11:00 到 15:45 約 4 個多小時，行程偏趕。","每個點停留要壓在 20 到 45 分鐘；午餐不要吃太久。","16:00 一定要出發，上野站前店 20:00 打烊，遲到就還不了車。","時間不夠時，先拿掉雲場池，再拿掉聖保羅天主教堂。","高原教堂與石之教堂冬天的開放時間要先查，進場可能有時間限制。"]},
+  {"t":"11:15","title":"丸山咖啡 榆樹街店","q":"丸山珈琲 ハルニレテラス店","desc":"榆樹街裡的咖啡店，點杯咖啡暖身，也可以買咖啡豆回家。","tags":[["w","步行"]]},
+  {"t":"11:45","title":"高原教堂","q":"軽井沢高原教会","desc":"林中的小教堂，離榆樹街不遠。","tags":[["w","步行 約 15 分，或開車 約 5 分"]]},
+  {"t":"12:30","title":"石之教堂","q":"石の教会 内村鑑三記念堂","desc":"石造的建築與樹林很搭，冬天日落早，先看。","tags":[["o","開車 約 5 分"]],"must":true},
+  {"meal":"午餐","t":"13:00","hint":"村民食堂要排隊，排太久就換一家。午餐不要吃太久。","food":[["村民食堂","村民食堂 軽井沢","要排隊。和牛三吃、味噌起司漢堡排。星野區，營業 11:30 到 21:30，全年無休。"],["川上庵 輕井澤本店","川上庵 軽井沢本店","蕎麥麵天花板，必點炸蝦天婦羅蕎麥麵。午餐不能預約，晚餐可以預約。"],["肉亭ふたご iki 輕井澤店","肉亭ふたご iki 軽井沢店","價位比較高的燒肉店，輕井澤最好吃的燒肉。"],["TsuruTonTan 輕井澤","TsuruTonTan UDON NOODLE Brasserie 軽井沢","烏龍麵。"],["酢重正之 輕井澤","レストラン酢重正之 軽井沢","日式餐廳。"]]},
+  {"t":"14:15","title":"舊輕井澤銀座通","q":"旧軽井沢銀座通り","desc":"老街上有咖啡廳與果醬店，逛約 45 分鐘。","tags":[["o","從星野區開車 約 20 分"]],"must":true,"eat":[["Sawamura 舊輕井澤","ベーカリー&レストラン沢村 旧軽井沢","舊輕井澤最大的餐廳之一。"],["虹の義式冰淇淋店","虹のジェラート屋さん","水果 gelato。"]]},
+  {"t":"15:00","title":"聖保羅天主教堂","q":"軽井沢聖パウロカトリック教会","desc":"離銀座通步行約 3 分，木造三角屋頂的小教堂。","tags":[["w","步行 約 3 分"]],"must":true},
+  {"t":"15:30","title":"雲場池","q":"雲場池","desc":"舊輕井澤旁的小池塘，冬天安靜走一圈，約 20 分鐘。看完直接出發回東京。","more":[["白絲瀑布","白糸の滝","從舊輕井澤開車約 20 分，走白糸ハイランドウェイ（收費道路，普通車約 500 日圓）。冬天水量穩定，有時有冰柱，路面可能結冰。"],["輕井澤 Prince Shopping Plaza（Outlet）","軽井沢・プリンスショッピングプラザ","在輕井澤站旁，回程上高速前順路逛。"],["單車路線","","把車停在輕井澤站，騎「輕井澤站 → 雲場池 → 舊輕井澤銀座通」。冬天很冷，單車租借的營運時間要先查。"]],"tags":[["o","開車 約 10 分"]]},
+  {"t":"19:15","title":"Nippon Rent-A-Car 上野站前（還車）","q":"ニッポンレンタカー 上野駅前営業所","desc":"16:00 離開輕井澤，開車約 2.5 到 3 小時，年末車流可能更久。上野站前店 20:00 打烊，請在 20:00 前還車；還車前依租車合約加油。","tags":[["o","開車 約 2.5 到 3 小時"]]},
+  {"t":"20:15","title":"The Park Cross Morishita","q":"The Park Cross Morishita","desc":"還完車步行到上野御徒町站，搭大江戶線到森下約 10 分。Airbnb 16:00 起可入住，晚到的話先跟房東說一聲。","tags":[["t","大江戶線 上野御徒町到森下 約 10 分"]],"stay":true},
+  {"meal":"晚餐","t":"20:45"}
+ ],"tip":"冬天輕井澤約 16:30 日落，山路可能結冰，16:00 一定要出發。回程在上高速前先加滿油，離開高速後找上野站前附近的加油站，20:00 前還車。"},
+{"date":"2026-12-29","d":"12/29","w":"二","name":"小網神社、淺草、晴空塔與銀座","sum":"上午逛小網神社並吃一里壽喜燒，接著淺草寺與晴空塔，傍晚在銀座吃 Age.3 再逛街，晚餐到築地吃壽司。","items":[
+  {"t":"10:30","title":"小網神社","q":"小網神社","desc":"平日人潮較少，授與所 9:00 到 17:00，逛約 40 分鐘。","tags":[["t","森下搭都營新宿線 1 站到濱町"],["w","步行 約 10 分"]],"must":true},
+  {"meal":"午餐","t":"11:30","hint":"小網神社逛完就在附近吃。不能預約、只有 12 席，要排隊；年末營業時間出發前先查。","food":[["一里 壽喜燒 日本橋","いちり すき焼き 日本橋","小網神社附近的壽喜燒，不能預約，只有 12 席。","must"],["今半 本店（淺草）","今半 本店 浅草","壽喜燒。一里排太久時，改到淺草吃。"]]},
+  {"t":"12:45","title":"淺草寺","q":"浅草寺","desc":"雷門、仲見世與本堂，白天去，逛約 1 小時。","tags":[["w","步行到人形町站"],["t","淺草線 約 15 分"]],"must":true,"eat":[["淺草メン","浅草メン","有名的炸肉餅。"],["淺草うなな（鰻魚飯糰）","浅草うなな","國產鰻魚烤飯糰，可以提早領號碼牌。"],["八十八良葉舍 淺草","八十八良葉舎 浅草","鎌倉、澀谷也有分店，推薦抹茶加冰淇淋。"],["FUGLEN ASAKUSA","FUGLEN ASAKUSA","據說是世界上最好喝的咖啡。"],["銀座 Brazil","銀座ブラジル","名字有銀座，但位置在淺草附近。老派早餐店，可以當點心吃。"],["新仲見世的草莓大福","新仲見世商店街","新仲見世商店街裡有很多家草莓大福。"],["壽々喜園 淺草本店","壽々喜園 浅草本店","號稱世界最濃抹茶。"],["鳴門鯛燒本舖 淺草新仲見世通店","鳴門鯛焼本舗 浅草新仲見世店","鯛魚燒，很多地方有分店。"]]},
+  {"t":"14:30","title":"東京晴空塔","q":"東京スカイツリー","desc":"上展望台看一圈，約 1 到 1.5 小時。","tags":[["t","淺草線 約 5 分"],["w","或沿隅田川步行 約 20 分"]],"must":true},
+  {"meal":"下午茶","t":"16:15","hint":"Age.3 一定要吃，其他幾家想吃再選。","food":[["Age.3 炸三明治 銀座","Age.3 銀座","現點現炸的炸三明治，從銀座一丁目站步行約 3 分。","must"],["銀座 Orions","銀座オリオンズ","現場炙燒焦糖布丁聖代。"],["STRAWBERRY MANIA","STRAWBERRY MANIA 銀座","草莓甜點。"],["みゆき館 銀座 5 丁目店","カフェ ド 銀座みゆき館 銀座5丁目店","草莓千層派。"]]},
+  {"t":"16:45","title":"銀座","q":"銀座","desc":"百貨與專賣店集中，從有樂町走到新橋，逛約 1.5 小時，18:45 到築地吃晚餐。","tags":[["t","押上站搭淺草線直達東銀座 約 20 分"]],"map":true},
+  {"meal":"晚餐","t":"18:45","hint":"すしざんまい 已排進來；其他幾家想換口味時再選。","food":[["すしざんまい 本店（築地）","すしざんまい 本店","24 小時營業的 1 號店，在築地場外市場，不能預約。築地站、東銀座站步行約 3 分。","plan"],["すしざんまい 有樂町店","すしざんまい 有楽町店","同一家的分店，在有樂町，離銀座比較近。營業約 11:00 到 22:30，出發前再看一次。"],["築地 うに虎","うに虎 築地 仲通り","築地必吃的海膽丼。"],["天丼いつき 銀座","天丼専門 銀座いつき 銀座インズ店","天婦羅天花板，必吃流心溏心蛋。"],["根室花まる KITTE 丸之內店","回転寿司 根室花まる KITTE丸の内店","大家都很推的迴轉壽司。"],["Ginza Sand","銀座サンド","必點和牛菲力炸三明治。"],["五代目花山烏龍麵 銀座店","五代目花山うどん 銀座店","寬烏龍麵，可以提早先抽號碼牌。"]]}
+ ],"tip":"晚餐後約 20:15 回住宿。從東銀座搭淺草線到東日本橋，轉新宿線（馬喰橫山站）到森下，約 25 分。"},
+{"date":"2026-12-30","d":"12/30","w":"三","name":"鎌倉與江之島","sum":"平日一早去鎌倉避開人潮，下午沿江之電看海，傍晚上江之島看夕陽。","items":[
+  {"t":"09:00","title":"鶴岡八幡宮","q":"鶴岡八幡宮","desc":"從鎌倉站沿若宮大路走過去，平日早上人最少。","tags":[["t","07:45 從森下出發，新宿線到馬喰橫山，步行轉馬喰町站，搭 JR 橫須賀線直達鎌倉 約 1 小時 20 分"],["w","步行 約 15 分"]],"must":true},
+  {"t":"10:15","title":"小町通","q":"小町通り","desc":"鎌倉站旁的商店街，店家約 10 點開門，邊走邊逛。","tags":[["w","步行"]]},
+  {"meal":"午餐","t":"12:00","hint":"吻仔魚是鎌倉的招牌。","food":[["鎌倉和鮮","鎌倉和鮮","吻仔魚新鮮好吃，只收現金。"],["小町通","小町通り","逛吃一條街，邊走邊吃也可以當午餐。"]]},
+  {"t":"13:00","title":"鎌倉高校前站","q":"鎌倉高校前駅","desc":"平交道口、電車與海同框，是江之電沿線最經典的畫面。","tags":[["t","12:30 從鎌倉站搭江之電 約 15 分"]],"must":true},
+  {"t":"13:45","title":"七里濱","q":"七里ヶ浜","desc":"沿著海岸慢慢走，冬天的海風很涼，記得帶外套。","tags":[["w","步行"]]},
+  {"t":"15:00","title":"江之島","q":"江の島","desc":"逛江島神社，上展望燈塔看夕陽，天氣好時看得到富士山。冬季約 16:40 前後日落。","tags":[["t","14:30 搭江之電到江之島站"],["w","步行 約 15 分過橋進島"]],"must":true},
+  {"meal":"江之島上吃","t":"15:30","hint":"標「愛情怎麼翻譯 同款」的 4 家，都在江之島上。魚見亭約 17:00 打烊，要早點到。","food":[["魚見亭","魚見亭 江の島","懸崖上的海景餐廳，有機會看到富士山。"],["福てんかつ 湘南台站前店","福てんかつ 湘南台駅前店","定食。這家分店在湘南台站前，不在江之島上。"],["あさひ本店 江之島頂上店","あさひ本店 江の島頂上店","魷魚大脆餅。小心烏鴉或老鷹搶食。","drama"],["tenzan lab. 咖啡廳","tenzan lab.","咖啡廳。","drama"],["島之茶屋 あぶらや","島の茶屋あぶらや","","drama"],["中村屋本店茶房","中村屋本店茶房","","drama"],["江之島手作布丁 ENOSHIMA PUDDING","ENOSHIMA PUDDING 江ノ島","江之島站附近的下午茶。"]]},
+  {"meal":"晚餐","t":"18:30"}
+ ],"tip":"1/1 到 1/3 鎌倉容易有初詣人潮與交通管制，所以排在 12/30 平日。回程搭小田急或江之電轉 JR 回東京；橫須賀線坐到馬喰町，可再轉新宿線回森下。"},
+{"date":"2026-12-31","d":"12/31","w":"四","name":"川越小江戶，晚上明治神宮跨年","sum":"白天去川越走一圈，傍晚回到森下休息，晚上出發去明治神宮跨年。","items":[
+  {"t":"09:15","title":"池袋站（買川越周遊券）","q":"東武旅遊服務中心 池袋","desc":"到東武旅遊服務中心池袋買「川越優惠周遊券 Premium」，大人 ¥1,200，含池袋到川越的東武東上線來回，以及川越市內東武巴士一日不限次數搭乘（認明橘色巴士）。","notes":["購票要出示護照，帶兩人份。","票限購買後 1 個月內使用，只有使用當天有效，1 人限用 1 次。","回程要搭往池袋的東武東上線。","售票處：東武旅遊服務中心池袋，或東上線池袋站窗口，窗口的營業時間出發前先查。"],"tags":[["t","從森下搭地鐵到池袋"]]},
+  {"t":"10:30","title":"川越站","q":"川越駅","desc":"東武東上線從池袋到川越約 30 到 45 分鐘，下車後開始走川越小江戶。","tags":[["t","東武東上線 約 30 到 45 分"]]},
+  {"t":"10:50","title":"川越八幡宮","q":"川越八幡宮","desc":"從川越站過來的第一站，參拜約 25 分鐘。","tags":[["w","步行，或搭橘色東武巴士"]]},
+  {"t":"11:20","title":"喜多院","q":"喜多院","desc":"川越最有名的古寺，逛約 1 小時。年末開放時間出發前先查。","tags":[["w","步行，或搭橘色東武巴士"]]},
+  {"t":"12:25","title":"川越冰川神社","q":"川越氷川神社","desc":"祈求姻緣的神社，逛約 40 分鐘。","tags":[["w","步行，或搭橘色東武巴士"]]},
+  {"meal":"午餐","t":"13:15","hint":"川越午餐挑一家。小川菊資料上每週四公休，12/31 剛好是週四，可能沒開。","food":[["林屋","うなぎ 林屋 川越","最有名的鰻魚飯。"],["肉とだし うどん川匠","肉とだし うどん川匠","烏龍麵、和牛飯。"],["鳥清 小江戶釜飯","小江戸釜めし 鳥清","釜飯。"],["Kumajin 蕎麥麵與甜點","蕎麦 甘味 クマ甚","蕎麥麵。"],["和心 川越店","和心 川越店","生雞蛋拌飯，可以配四種醬油。"],["八州亭","まかない処 大正蔵 八州亭","在大正蔵裡的食堂。"],["小川菊","うなぎ 小川菊 川越","鰻魚飯老店。資料上每週四公休，12/31 可能沒開。"],["陶路子","陶路子 とろっこ 川越","推薦地瓜迷你懷石料理。"]]},
+  {"t":"14:15","title":"川越一番街","q":"川越 一番街","desc":"黑瓦土牆的藏造老街，邊走邊拍照、吃小點心。","tags":[["w","步行，或搭橘色東武巴士"]],"must":true},
+  {"t":"14:40","title":"時之鐘","q":"時の鐘","desc":"川越的象徵，一天敲 4 次鐘，在一番街上就看得到。","tags":[["w","步行"]],"must":true},
+  {"t":"15:00","title":"大正浪漫夢大街","q":"大正ロマン夢通り","desc":"連著一番街的大正風商店街，慢慢走過去。","tags":[["w","步行"]],"eat":[["金魚亭 大正浪漫夢大街店","金魚亭 大正ロマン夢通り店","外帶店。必吃金魚燒、金魚缸汽水。"],["芋川 IMOKAWA","芋川 IMOKAWA MINAMIMACHI COFFEE","必吃焦糖烤地瓜。"],["Elevato 川越藝術咖啡廳","川越アートカフェ エレバート","復古咖啡廳，有地瓜布丁。"],["COEDO HACHI","COEDO HACHI","炙烤地瓜焦糖布丁。"]]},
+  {"t":"15:20","title":"星巴克 川越店","q":"スターバックス 川越","desc":"藏造風格的星巴克，坐下來喝杯熱飲暖身，約 30 分鐘。","tags":[["w","步行"]]},
+  {"t":"15:55","title":"菓子屋橫丁","q":"菓子屋横丁","desc":"懷舊的糖果點心巷，店家可能提早收，先買先吃。","tags":[["w","步行 約 5 分"]]},
+  {"t":"16:30","title":"熊野神社","q":"川越熊野神社","desc":"最後一站，參拜後回川越站，搭東武東上線回池袋。","tags":[["w","步行"]]},
+  {"meal":"晚餐","t":"19:00"},
+  {"t":"23:00","title":"明治神宮","q":"明治神宮","desc":"12/31 整夜開放，排隊時間很長，帶好暖暖包、手套與熱飲。參拜完成後返回住宿；跨年夜電車通常會加開，回程時刻出發前先查。","tags":[["t","22:30 出發，大江戶線從森下直達代代木 約 30 分"],["w","步行"]],"must":true}
+ ],"tip":"12/31 傍晚約 16:35 日落，川越的店家可能提早收，菓子屋橫丁請 16:00 前到。川越城本丸御殿 12/29 到 1/3 休館，這天不排。回森下後睡一下，22:30 出發。神宮周邊在跨年夜有人潮管制，開門時間與交通規定請以官網公告為準。"},
+{"date":"2027-01-01","d":"1/1","w":"五","name":"元旦，下午走高尾山","sum":"睡飽再出門，14:00 後上高尾山，搭纜車上下，傍晚回東京。","items":[
+  {"t":"12:45","title":"高尾山口站","q":"高尾山口駅","desc":"新宿搭京王線到終點高尾山口站，站前可以先吃午餐。","notes":["新宿到高尾山口約 50 到 60 分鐘，森下到新宿再加約 30 分，出門時間抓 11:15。","元旦的纜車與山上人潮很多，排 14:00 後再上山。","纜車與登山道在元旦的營運時間會調整，出發前看高尾山纜車官網。","若人潮太多或下雨，備案改去谷根千：谷中銀座、根津神社、千駄木一帶散步。"],"tags":[["t","森下到新宿，再搭京王線特急到高尾山口 約 1.5 小時"]]},
+  {"meal":"午餐","t":"13:00"},
+  {"t":"14:00","title":"清瀧站（高尾山纜車）","q":"高尾山ケーブルカー 清滝駅","desc":"從高尾山口站步行到清瀧站搭纜車，約 6 分鐘到高尾山站，元旦要排隊。","tags":[["w","步行 約 3 分"],["x","纜車 約 6 分"]]},
+  {"t":"14:45","title":"高尾山站展望台","q":"高尾山駅 展望台","desc":"纜車下車後的展望台，晴天看得到遠方的街景與富士山。","tags":[["w","步行"]],"must":true},
+  {"t":"15:15","title":"高尾山藥王院","q":"高尾山薬王院","desc":"高尾山最有名的寺院，元旦有新春的參拜人潮，要排隊參拜。","tags":[["w","從高尾山站步行 約 20 分"]],"must":true},
+  {"t":"16:30","title":"搭纜車下山","q":"高尾山ケーブルカー 高尾山駅","desc":"日落前回到高尾山站，搭纜車下山，回到高尾山口站。","tags":[["x","纜車 約 6 分"]]},
+  {"meal":"晚餐","t":"18:00"}
+ ],"tip":"元旦到 1/3 是高尾山的初詣期，10:00 到 14:00 最擠，纜車排隊約 30 到 60 分，所以排 14:00 後上山。日落約 16:40，不走山路下山，纜車上下。大多數店家元旦休息。"},
+{"date":"2027-01-02","d":"1/2","w":"六","name":"原宿到澀谷，晚上看夜景","sum":"上午原宿與表參道，下午代官山與中目黑，傍晚到澀谷吃晚餐，21:00 上 SHIBUYA SKY。","items":[
+  {"t":"10:30","title":"原宿","q":"原宿","desc":"先走表參道這一側，避開明治神宮的初詣人潮。","tags":[["t","大江戶線到代代木，轉 JR 山手線 1 站 約 35 分"]]},
+  {"t":"11:45","title":"表參道","q":"表参道","desc":"沿著林蔭大道散步。","tags":[["w","步行"]]},
+  {"meal":"午餐","t":"12:30","hint":"表參道逛完到惠比壽吃早午餐，再去代官山。1/2 剛過年，出發前先查有沒有營業。","food":[["繁邦","繁邦 恵比寿","早午餐，離惠比壽站步行約 3 分。營業 9:00 到 15:00、17:30 到 23:00，不定休。","must"]]},
+  {"t":"13:45","title":"代官山","q":"代官山","desc":"從澀谷轉東急東橫線一站。","tags":[["t","東橫線"]]},
+  {"t":"15:30","title":"中目黑","q":"中目黒","desc":"白天沿目黑川散步，景色最好。","tags":[["t","東橫線 約 3 分"]]},
+  {"t":"17:00","title":"澀谷十字路口","q":"渋谷スクランブル交差点","desc":"搭東橫線回澀谷，先在十字路口看人潮。","tags":[["t","東橫線 約 5 分"]],"must":true},
+  {"t":"17:30","title":"澀谷中心街","q":"渋谷センター街","desc":"天黑後的霓虹最好看，順路逛逛。","tags":[["w","步行"]]},
+  {"meal":"晚餐","t":"18:45"},
+  {"t":"20:30","title":"SHIBUYA SKY","q":"SHIBUYA SKY","desc":"預計訂 21:00 場，時間指定票，請提早 20 到 30 分鐘到場。屋頂遇強風會關閉，出發前看天氣。","tags":[["w","從澀谷中心街步行 約 5 分"]],"must":true}
+ ],"tip":"SHIBUYA SKY 預計訂 21:00 場，屋頂遇強風會關閉，出發前看天氣。看完約 22:00 回程，從澀谷搭半藏門線到九段下，轉新宿線到森下，約 35 分，回到住宿大約 22:45。明天 07:30 就要出發，行李今晚前先整理好。"},
+{"date":"2027-01-03","d":"1/3","w":"日","name":"回家","sum":"早起前往成田機場，搭 11:25 的班機回桃園。","items":[
+  {"t":"08:00","title":"京成 Skyliner","desc":"京成上野站到成田機場。1/3 單程 e-ticket 已訂，臉部辨識也已登記，流程跟 12/25 一樣。行李多的話，07:30 出發時可改搭計程車到京成上野。","notes":["到有「Face Check in Go」的閘門刷臉。京成上野站的閘門位置，到站後看指標；找不到就改去取票櫃台或特急券售票機。","只有一個人登記了臉，兩個人要緊跟著一起通過閘門。","刷臉搭的是最近一班。想指定班次，改走取票：出示 e-ticket 的引換 QR code，並說出想搭的時間；售票機按「Code Exchange」掃 QR code。","Skyliner 在「空港第2ビル」站下車，這一站在第 2 航廈地下。下車時把票交給有人值守的閘門人員。"],"tags":[["t","07:30 從森下出發，大江戶線到上野御徒町 約 10 分"],["w","步行 約 7 分到京成上野站"],["x","Skyliner 約 41 分"]]},
+  {"t":"08:45","title":"成田機場第 2 航廈","q":"成田国際空港 第2ターミナル","desc":"台灣虎航在第 2 航廈，報到櫃台在 3 樓。報到、託運行李與安檢，11:25 台灣虎航 IT 201 起飛，飛行約 3 小時 20 分。","tags":[["o","飛機 IT 201"]]},
+  {"t":"14:45","title":"桃園機場","desc":"抵達桃園，旅程結束，回到家了。","must":true}
+ ],"tip":"大行李前一晚先整理好，早上才不會手忙腳亂。"}
+];
+
+/* ============== todo / prep / pack data ============== */
+const TODO=[
+ {
+  "title": "預訂與購票",
+  "items": [
+   {
+    "id": "t1",
+    "txt": "teamLab Planets 時間指定票（已訂）",
+    "when": "12/26",
+    "note": "12/26 11:00 到 11:30 場次"
+   },
+   {
+    "id": "t2",
+    "txt": "SHIBUYA SKY 時間指定票",
+    "when": "1/2",
+    "note": "預計訂 21:00 場，還沒訂"
+   },
+   {
+    "id": "t6",
+    "txt": "京成 Skyliner 成田到上野",
+    "when": "12/25",
+    "note": "已訂，已登記臉部辨識；一人登記即可，兩人一起過閘門"
+   },
+   {
+    "id": "t24",
+    "txt": "京成 Skyliner 上野到成田",
+    "when": "1/3",
+    "note": "已訂，已登記臉部辨識"
+   },
+   {
+    "id": "t16",
+    "txt": "租車（已訂）：Nippon Rent-A-Car 上野站前",
+    "when": "12/27",
+    "note": "12/27 08:30 取車，12/28 20:00 前同店還車；台灣駕照要附日文譯本"
+   },
+   {
+    "id": "t17",
+    "txt": "租 ETC 卡"
+   },
+   {
+    "id": "t25",
+    "txt": "把 Skyliner e-ticket 的購票紀錄與 QR code 截圖存在手機",
+    "note": "取票或刷臉失敗時要用"
+   },
+   {
+    "id": "t28",
+    "txt": "向 Nippon 加購雪胎，或請櫃台確認車子已含雪胎",
+    "when": "12/27",
+    "note": "草津、輕井澤冬天會結冰，也問要不要防滑鏈"
+   },
+   {
+    "id": "t29",
+    "txt": "12/31 在池袋買東武「川越優惠周遊券 Premium」",
+    "when": "12/31",
+    "note": "大人 ¥1,200，要帶護照，當天購買當天使用"
+   }
+  ]
+ },
+ {
+  "title": "資料補齊",
+  "items": [
+   {
+    "id": "t11",
+    "txt": "補上還沒選的餐點",
+    "when": "行程",
+    "note": "12/25 晚餐、12/27 午晚餐、12/28 晚餐、12/30 晚餐、12/31 晚餐、1/1 午晚餐、1/2 晚餐"
+   },
+   {
+    "id": "t22",
+    "txt": "向兩處 Airbnb 房東詢問入住方式與行李寄放",
+    "when": "12/25、12/28"
+   }
+  ]
+ },
+ {
+  "title": "出發前先查",
+  "items": [
+   {
+    "id": "t23",
+    "txt": "台場彩虹煙火當天是否照常舉行",
+    "when": "12/26",
+    "note": "遇惡劣天氣會中止，不補辦"
+   },
+   {
+    "id": "t12",
+    "txt": "草津與輕井澤一帶的冬季路況與封路資訊",
+    "when": "12/27"
+   },
+   {
+    "id": "t13",
+    "txt": "明治神宮跨年開門時間與交通管制公告",
+    "when": "12/31"
+   },
+   {
+    "id": "t14",
+    "txt": "東京鐵塔今年的點燈時間",
+    "when": "12/25"
+   },
+   {
+    "id": "t15",
+    "txt": "晴空塔 12/29 營業時間與上展望台票價",
+    "when": "12/29"
+   },
+   {
+    "id": "t19",
+    "txt": "12/31 跨年夜從明治神宮回住宿的方式",
+    "when": "12/31"
+   },
+   {
+    "id": "t27",
+    "txt": "高原教堂、石之教堂、村民食堂與丸山咖啡的冬季營業時間",
+    "when": "12/28"
+   },
+   {
+    "id": "t30",
+    "txt": "高尾山纜車在 1/1 的營運時間與末班",
+    "when": "1/1"
+   },
+   {
+    "id": "t31",
+    "txt": "喜多院、川越一番街在 12/31 的開放時間",
+    "when": "12/31"
+   },
+   {
+    "id": "t32",
+    "txt": "一里 壽喜燒 日本橋 在 12/29 的營業時間",
+    "when": "12/29",
+    "note": "不能預約、只有 12 席，會排隊"
+   },
+   {
+    "id": "t33",
+    "txt": "繁邦 在 1/2 是否營業",
+    "when": "1/2",
+    "note": "剛過年，營業時間出發前再看一次"
+   }
+  ]
+ }
+];
+const PREP=[
+ {title:'證件與入境',items:[
+  {id:'p1',txt:'護照效期與姓名拼音再檢查一次'},
+  {id:'p2',txt:'填寫 Visit Japan Web',note:'入境審查與海關申報，存好 QR code'},
+  {id:'p3',txt:'電子機票與登機資料截圖存在手機'},
+  {id:'p4',txt:'旅遊保險'},
+  {id:'p13',txt:'台灣駕照與日文譯本',note:'租車要用，譯本到監理站辦理'}
+ ]},
+ {title:'航班與行李',items:[
+  {id:'p5',txt:'確認兩家航空的行李額度',note:'廉航的託運行李通常要另外加購'},
+  {id:'p6',txt:'線上報到'},
+  {id:'p7',txt:'行動電源放在手提行李'}
+ ]},
+ {title:'通訊與金錢',items:[
+  {id:'p8',txt:'eSIM 或日本網卡'},
+  {id:'p9',txt:'日幣現金'},
+  {id:'p10',txt:'信用卡與行動支付設定好海外使用'},
+  {id:'p11',txt:'交通 IC 卡加值，或設定手機版 Suica'},
+  {id:'p12',txt:'下載離線地圖與所有訂單截圖'}
+ ]}
+];
+const PACK=[
+ {title:'我的清單',items:[
+  {id:'u1',txt:'手機充電線、行充'},{id:'u2',txt:'牙刷、洗面乳、牙膏'},{id:'u3',txt:'刮鬍刀'},{id:'u4',txt:'衣服、襪子、內褲'},
+  {id:'u5',txt:'保養品（保濕、化妝水）'},{id:'u6',txt:'塑膠袋'},{id:'u7',txt:'墨鏡、帽子'},{id:'u8',txt:'平板'},
+  {id:'u9',txt:'個人藥品'},{id:'u10',txt:'塑型片'},{id:'u11',txt:'羽絨衣'},{id:'u12',txt:'睡衣'},
+  {id:'u13',txt:'塑型片藥水'},{id:'u14',txt:'衛生紙隨身包'},{id:'u15',txt:'暖暖包'},{id:'u16',txt:'AirPods'},
+  {id:'u17',txt:'發熱衣'},{id:'u18',txt:'小零食'}
+ ]},
+ {title:'補充項目',items:[
+  {id:'k1',txt:'護照'},{id:'k2',txt:'日幣現金與信用卡'},{id:'k3',txt:'登機證與預訂截圖'},{id:'k4',txt:'保險資料'},
+  {id:'k6',txt:'刷毛上衣'},{id:'k7',txt:'圍巾、手套、毛帽'},{id:'k8',txt:'保暖襪'},
+  {id:'k9',txt:'好走的防滑鞋',note:'草津、輕井澤可能有積雪'},
+  {id:'k11',txt:'護唇膏與乳液',note:'冬天很乾燥'},{id:'k12',txt:'眼鏡或隱形眼鏡'},{id:'k15',txt:'口罩'},
+  {id:'k18',txt:'多孔充電頭或延長線'},{id:'k19',txt:'相機與記憶卡'},
+  {id:'k20',txt:'草津一晚用的輕便小袋',note:'12/27 住草津，放好換洗衣物與盥洗用品即可'},{id:'k21',txt:'折疊傘'},{id:'k22',txt:'環保袋'},{id:'k23',txt:'小毛巾與密封袋'}
+ ]}
+];
+const STAYS=[
+ {
+  "id": "misuji",
+  "name": "第一段東京（三筋）",
+  "nights": [
+   "12/25",
+   "12/26"
+  ],
+  "note": "Airbnb。12/25 入住，12/27 一早取車前往草津，共 2 晚。",
+  "pre": {
+   "name": "HYGGE Shin Okachimachi",
+   "addr": "2-chōme-15-12 Misuji, Taito City, Tokyo 111-0055",
+   "cin": "12/25 入住",
+   "cout": "12/27 退房"
+  }
+ },
+ {
+  "id": "kusatsu",
+  "name": "草津（湯畑泉水）",
+  "nights": [
+   "12/27"
+  ],
+  "note": "已訂 1 晚，標準房附露天風呂與廚房，不含餐。12/5 前可免費取消，12/23 之後不可退款。",
+  "pre": {
+   "name": "Kusatsu Onsen Yubatake Sensui（湯畑泉水）",
+   "addr": "392-1 Kusatsu, Kusatsumachi, 〒377-1711 群馬縣草津町",
+   "cin": "12/27 15:00 到 22:00",
+   "cout": "12/28 10:00 前"
+  }
+ },
+ {
+  "id": "tokyo2",
+  "name": "第二段東京（森下）",
+  "nights": [
+   "12/28",
+   "12/29",
+   "12/30",
+   "12/31",
+   "1/1",
+   "1/2"
+  ],
+  "note": "Airbnb。12/28 晚上還車後入住，共 6 晚，1/3 早上前往成田機場。",
+  "pre": {
+   "name": "The Park Cross Morishita",
+   "addr": "1-chōme-16-3 Kikukawa, Sumida City, 東京都 130-0024",
+   "cin": "12/28 16:00 起",
+   "cout": "1/3 10:00 前"
+  }
+ }
+];
+const FIELDS=[['name','飯店名稱'],['addr','地址'],['cin','入住日期與時間'],['cout','退房日期與時間']];
+const FIELD_OPT=[['conf','訂房編號（選填）']];
+
+/* ---- 銀座逛街地圖資料（示意圖） ---- */
+const GINZA_STOPS=[
+ ['BicCamera 有樂町店',120],['東急 HANDS 銀座店',148],['有樂町 丸井百貨',112],['LOFT 銀座店',250],['OS 藥妝 銀座店',284],
+ ['OK 超市 銀座店',152],['無印良品 銀座',252],['Tiffany & Co. 銀座本店',276],['伊東屋 銀座本店',232],['松屋銀座',256],
+ ['Cartier 銀座精品店',212],['銀座三越',238],['GU 銀座店',128],['和光',214],['Coach 銀座店',248],
+ ['Gucci 銀座店',272],['Louis Vuitton 銀座並木通店',104],['Dior 銀座店',128],['UNIQLO 銀座店',226],['ZARA 銀座店',252],
+ ['Sony Store 銀座',282],['松本清 銀座店',252],['唐吉訶德 銀座本館',112],['Apple 銀座',156],['博品館 TOY PARK 銀座本店',214]
+];
+function ginzaMap(){
+  const pts=GINZA_STOPS.map((s,i)=>[s[1],92+i*24.5]);
+  const path=[[58,52]].concat(pts).concat([[58,716]]).map((p,i)=>(i?'L':'M')+p[0]+' '+p[1]).join(' ');
+  const dots=pts.map((p,i)=>`<g><circle cx="${p[0]}" cy="${p[1]}" r="11.5" fill="#8A6D3B"/><text x="${p[0]}" y="${p[1]+4.5}" text-anchor="middle" font-size="12.5" font-weight="700" fill="#fff">${i+1}</text></g>`).join('');
+  const st=(x,y,t)=>`<g><rect x="${x}" y="${y}" width="76" height="26" rx="13" fill="#FFFFFF" stroke="#8A6D3B" stroke-width="1.5"/><text x="${x+38}" y="${y+17.5}" text-anchor="middle" font-size="15" font-weight="700" fill="#1D1D1F">${t}</text></g>`;
+  const svg=`<svg viewBox="0 0 360 770" role="img" aria-label="銀座逛街示意地圖，由有樂町站走到新橋站" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,'PingFang TC','Noto Sans TC','Noto Sans CJK TC',sans-serif">
+<rect x="0" y="0" width="360" height="770" rx="14" fill="#FBFAF7"/>
+<rect x="176" y="52" width="30" height="680" fill="#EFEBE2"/>
+<rect x="96" y="52" width="16" height="680" fill="#F3F1EC"/>
+<rect x="14" y="316" width="332" height="28" fill="#EFEBE2"/>
+<rect x="14" y="632" width="332" height="28" fill="#EFEBE2"/>
+<text x="191" y="560" font-size="15" fill="#6B675F" text-anchor="middle" transform="rotate(-90 191 560)" letter-spacing="3">中央通</text>
+<text x="104" y="200" font-size="13" fill="#6B675F" text-anchor="middle" transform="rotate(-90 104 200)" letter-spacing="2">並木通</text>
+<text x="326" y="336" font-size="15" fill="#6B675F" text-anchor="end" letter-spacing="3">晴海通</text>
+<text x="326" y="652" font-size="15" fill="#6B675F" text-anchor="end" letter-spacing="3">外堀通</text>
+<circle cx="191" cy="330" r="5" fill="none" stroke="#8A6D3B" stroke-width="1.5"/>
+<text x="170" y="368" font-size="14" fill="#8A6D3B" font-weight="600" text-anchor="end">銀座四丁目</text>
+<path d="${path}" fill="none" stroke="#8A6D3B" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" opacity=".55"/>
+${st(20,24,'有樂町站')}${st(20,718,'新橋站')}
+${dots}
+<g transform="translate(318 44)"><path d="M0 -14 L7 4 L0 0 L-7 4 Z" fill="#6B675F"/><text x="0" y="22" text-anchor="middle" font-size="14" fill="#6B675F">北</text></g>
+</svg>`;
+  const list=`<ol class="glist">${GINZA_STOPS.map((s,i)=>`<li><i>${i+1}</i>${s[0]}</li>`).join('')}</ol>`;
+  return {svg,list,count:GINZA_STOPS.length,
+    note:'示意圖，位置與距離不是實際比例，到現場請用 Google 地圖確認。路線從有樂町站走到新橋站。',
+    marks:'沿路地標：LUMINE 有樂町、阪急 MEN\'S TOKYO、東急 PLAZA 銀座。'};
+}
+
+/* ================= helpers ================= */
+const $=(s,r=document)=>r.querySelector(s);
+const store={
+  get(k){try{return localStorage.getItem('tokyo26.'+k)}catch(e){return null}},
+  set(k,v){try{localStorage.setItem('tokyo26.'+k,v)}catch(e){}}
+};
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+/* ================= countdown ================= */
+const T0=new Date('2026-12-25T12:50:00+08:00'),T1=new Date('2027-01-03T14:45:00+08:00');
+function tick(){
+  const now=new Date(),diff=T0-now;
+  const cd=$('#cd'),msg=$('#cdMsg'),label=$('#cdLabel');
+  if(diff>0){
+    const s=Math.floor(diff/1000);
+    $('#cdD').textContent=Math.floor(s/86400);
+    $('#cdH').textContent=String(Math.floor(s%86400/3600)).padStart(2,'0');
+    $('#cdM').textContent=String(Math.floor(s%3600/60)).padStart(2,'0');
+    $('#cdS').textContent=String(s%60).padStart(2,'0');
+    cd.hidden=false;msg.hidden=true;label.textContent='距離出發還有';
+  }else{
+    cd.hidden=true;msg.hidden=false;
+    if(now<=T1){label.textContent='';msg.textContent='旅程進行中，玩得開心';}
+    else{label.textContent='';msg.textContent='旅程結束，歡迎回家';}
+  }
+}
+tick();setInterval(tick,1000);
+
+/* ================= itinerary ================= */
+const daysEl=$('#days'),panel=$('#panel');
+let cur=0,curStay=null;
+function todayIdx(){
+  try{
+    const s=new Date().toLocaleDateString('en-CA',{timeZone:'Asia/Tokyo'});
+    const i=DAYS.findIndex(d=>d.date===s);return i<0?0:i;
+  }catch(e){return 0}
+}
+DAYS.forEach((d,i)=>{
+  const b=document.createElement('button');
+  b.className='dchip';b.type='button';b.setAttribute('role','tab');b.id='tab'+i;
+  b.innerHTML=`<span class="d">${d.d}</span><span class="w">週${d.w}</span>`;
+  b.addEventListener('click',()=>select(i,true));
+  b.addEventListener('keydown',e=>{
+    if(e.key==='ArrowRight'){e.preventDefault();select(Math.min(i+1,DAYS.length-1),true,true)}
+    if(e.key==='ArrowLeft'){e.preventDefault();select(Math.max(i-1,0),true,true)}
+  });
+  daysEl.appendChild(b);
+});
+function noteBox(cls,icon,label,inner){return `<details class="cnote${cls}"><summary><span class="ni" aria-hidden="true">${icon}</span><span class="nt">${label}</span><span class="chev" aria-hidden="true"></span></summary>${inner}</details>`}
+function copyBtn(q){return `<button type="button" class="copy" data-q="${esc(q)}" aria-label="複製 ${esc(q)}"><span class="q">${esc(q)}</span><span class="cp">複製</span></button>`}
+const FB={must:'必吃',plan:'預排',drama:'愛情怎麼翻譯 同款'};
+function foodLis(list){return list.map(f=>{
+  if(typeof f==='string')return `<li class="grp">${esc(f)}</li>`;
+  const [n,jp,d,tg]=f;
+  return `<li><b class="n">${esc(n)}${tg?`<span class="fb fb-${tg}">${FB[tg]}</span>`:''}</b>${jp?copyBtn(jp):''}${d?`<span class="d">${esc(d)}</span>`:''}</li>`}).join('')}
+function itemHTML(it){
+  if(it.meal&&it.food){
+    return `<li class="ev food"><div class="t">${esc(it.t)}</div><div class="card"><h4>${esc(it.meal)}</h4>${it.hint?`<p>${esc(it.hint)}</p>`:''}<ul class="food-l">${foodLis(it.food)}</ul></div></li>`;
+  }
+  if(it.meal){
+    return `<li class="ev meal"><div class="t">${esc(it.t)}</div><div class="card"><h4>${esc(it.meal)}<span class="todo-badge">待補</span></h4><p>餐廳名稱與地點還沒填。</p></div></li>`;
+  }
+  if(it.blank){
+    return `<li class="ev meal"><div class="t">${esc(it.t)}</div><div class="card"><h4>${esc(it.title)}<span class="todo-badge">待補</span></h4><p>行程還沒決定。</p></div></li>`;
+  }
+  const tags=(it.tags||[]).map(([k,x])=>`<span class="tag tg-${k}">${esc(x)}</span>`).join('');
+  const stay=(it.stay&&curStay&&stayMissing(curStay.id))?`<a class="todo-badge stay-flag" href="#dayStay">住宿資料 待補</a>`:'';
+  const q=it.q?copyBtn(it.q):'';
+  const notes=it.notes?noteBox('','i',`注意事項（${it.notes.length} 項）`,`<ol>${it.notes.map(s=>`<li>${esc(s)}</li>`).join('')}</ol>`):'';
+  const more=it.more?noteBox(' more','+',`有時間可以加（${it.more.length} 處）`,`<ul class="more-l">${it.more.map(([n,jp,d])=>`<li><b>${esc(n)}</b>${jp?copyBtn(jp):''}<span class="d">${esc(d)}</span></li>`).join('')}</ul>`):'';
+  const eat=it.eat?noteBox(' more','吃',`順路可以吃（${it.eat.length} 家）`,`<ul class="more-l food-l">${foodLis(it.eat)}</ul>`):'';
+  let map='';
+  if(it.map){const g=ginzaMap();map=noteBox(' map','地',`銀座逛街地圖（${g.count} 間店）`,`<div class="gmap">${g.svg}<p class="gnote">${esc(g.note)}</p>${g.list}<p class="gnote">${esc(g.marks)}</p></div>`)}
+  return `<li class="ev${it.must?' must':''}"><div class="t">${esc(it.t)}</div><div class="card">${it.must?'<span class="must-badge">必去</span>':''}<h4>${esc(it.title)}</h4>${q}${it.desc?`<p>${esc(it.desc)}${stay?' ':''}${stay}</p>`:stay}${notes}${map}${more}${eat}${tags?`<div class="tags">${tags}</div>`:''}</div></li>`;
+}
+function render(i){
+  const d=DAYS[i];
+  curStay=stayFor(d);
+  panel.setAttribute('aria-labelledby','tab'+i);
+  panel.innerHTML=`<div class="p-head"><h3><small>${d.d}（週${d.w}）</small>${esc(d.name)}</h3><p>${esc(d.sum)}</p></div>
+  <ol class="tl">${d.items.map(itemHTML).join('')}</ol>
+  ${curStay?stayCardHTML(curStay):''}
+  ${d.tip?`<div class="tip"><b>小提醒　</b>${esc(d.tip)}</div>`:''}`;
+  bindStay();
+}
+function select(i,animate,focus){
+  cur=i;
+  [...daysEl.children].forEach((c,k)=>{
+    c.setAttribute('aria-selected',k===i?'true':'false');
+    c.tabIndex=k===i?0:-1;
+    c.classList.remove('pop');
+  });
+  render(i);
+  const chip=daysEl.children[i];
+  if(animate){
+    panel.classList.remove('pop');void panel.offsetWidth;panel.classList.add('pop');
+    void chip.offsetWidth;chip.classList.add('pop');
+  }
+  chip.scrollIntoView({inline:'center',block:'nearest',behavior:animate?'smooth':'auto'});
+  if(focus)chip.focus({preventScroll:true});
+  $('#prevDay').disabled=i===0;$('#nextDay').disabled=i===DAYS.length-1;
+}
+$('#prevDay').addEventListener('click',()=>{if(cur>0){select(cur-1,true);panel.scrollIntoView({block:'start',behavior:'smooth'})}});
+$('#nextDay').addEventListener('click',()=>{if(cur<DAYS.length-1){select(cur+1,true);panel.scrollIntoView({block:'start',behavior:'smooth'})}});
+let sx=null,sy=null;
+panel.addEventListener('touchstart',e=>{sx=e.touches[0].clientX;sy=e.touches[0].clientY},{passive:true});
+panel.addEventListener('touchend',e=>{
+  if(sx===null)return;
+  const dx=e.changedTouches[0].clientX-sx,dy=e.changedTouches[0].clientY-sy;
+  if(Math.abs(dx)>70&&Math.abs(dx)>Math.abs(dy)*1.6){
+    if(dx<0&&cur<DAYS.length-1)select(cur+1,true);
+    if(dx>0&&cur>0)select(cur-1,true);
+  }
+  sx=null;
+},{passive:true});
+select(todayIdx(),false);
+
+/* ================= checklists ================= */
+function buildChecklist(groups,mount,countEl,barEl,prefix){
+  const root=$(mount);
+  root.innerHTML=groups.map(g=>`<div class="group"><h3>${esc(g.title)}</h3>${g.items.map(it=>`
+    <label class="chk"><input type="checkbox" data-id="${prefix}${it.id}"><span class="box" aria-hidden="true"></span>
+    <span class="txt">${esc(it.txt)}${it.note?`<small>${esc(it.note)}</small>`:''}</span>${it.when?`<span class="tag when tg-b">${esc(it.when)}</span>`:''}</label>`).join('')}</div>`).join('');
+  const boxes=[...root.querySelectorAll('input')];
+  const upd=()=>{
+    const n=boxes.filter(b=>b.checked).length;
+    if(countEl)$(countEl).textContent=n+' / '+boxes.length;
+    if(barEl)$(barEl).style.width=(boxes.length?Math.round(n/boxes.length*100):0)+'%';
+  };
+  boxes.forEach(b=>{
+    b.checked=store.get(b.dataset.id)==='1';
+    b.addEventListener('change',()=>{store.set(b.dataset.id,b.checked?'1':'0');upd()});
+  });
+  upd();
+}
+buildChecklist(TODO,'#todoGroups','#todoCount','#todoBar','todo.');
+buildChecklist(PREP,'#prepGroups',null,null,'prep.');
+buildChecklist(PACK,'#packGroups','#packCount','#packBar','pack.');
+
+/* ================= stays (shown inside each day) ================= */
+function stayFor(d){return STAYS.find(s=>s.nights.includes(d.d))||null}
+function fv(s,k){const v=store.get('stay.'+s.id+'.'+k);return v===null?((s.pre&&s.pre[k])||''):v}
+function stayMissing(id){const s=STAYS.find(x=>x.id===id);return FIELDS.some(([k])=>!fv(s,k).trim())}
+function stayCardHTML(s){
+  const all=FIELDS.concat(FIELD_OPT);
+  return `<article class="stay day${stayMissing(s.id)?' missing':''}" id="dayStay">
+  <div class="s-head"><h3>今晚住宿<small>${esc(s.name)}</small></h3><span class="s-badge">待補</span></div>
+  <div class="s-nights"><b>預計住宿</b>${s.nights.map(n=>`<span class="tag tg-b">${n}</span>`).join('')}</div>
+  <p class="s-note">${esc(s.note)}</p>
+  <p class="s-hint">標示「待補」的欄位直接輸入即可，內容會存在這支裝置的瀏覽器裡。</p>
+  <div class="fields">${all.map(([k,l])=>`<div class="fld"><label for="f-${s.id}-${k}">${l}${(k==='name'||k==='addr')?`<button type="button" class="copy mini" data-from="f-${s.id}-${k}" aria-label="複製${l}"><span class="cp">複製</span></button>`:''}</label><input id="f-${s.id}-${k}" data-k="stay.${s.id}.${k}" data-f="${k}" placeholder="${FIELDS.some(f=>f[0]===k)?'待補':'選填'}" autocomplete="off"></div>`).join('')}</div>
+ </article>`;
+}
+function bindStay(){
+  const card=$('#dayStay');if(!card)return;
+  const s=STAYS.find(x=>card.querySelector('input').id.startsWith('f-'+x.id+'-'));
+  const ins=[...card.querySelectorAll('input')];
+  const req=ins.filter(i=>FIELDS.some(f=>f[0]===i.dataset.f));
+  const upd=()=>{
+    const miss=req.some(i=>!i.value.trim());
+    card.classList.toggle('missing',miss);
+    document.querySelectorAll('.stay-flag').forEach(f=>f.hidden=!miss);
+  };
+  ins.forEach(i=>{i.value=fv(s,i.dataset.f);i.addEventListener('input',()=>{store.set(i.dataset.k,i.value);upd()})});
+  upd();
+}
+
+/* ================= pages & nav ================= */
+const SUBIDS=['flights','todo','precheck','pack'];
+const tabs=[...document.querySelectorAll('.top a[data-page]')];
+const subs=[...document.querySelectorAll('.top a[data-s]')];
+function setPage(p,opts={}){
+  $('#page-trip').hidden=p!=='trip';
+  $('#page-prep').hidden=p!=='prep';
+  $('#subnav').hidden=p!=='prep';
+  tabs.forEach(a=>a.setAttribute('aria-current',a.dataset.page===p?'true':'false'));
+  subs.forEach(a=>a.setAttribute('aria-current','false'));
+  if(!opts.keepScroll)window.scrollTo(0,0);
+  try{history.replaceState(null,'',p==='prep'?'#prep':'#trip')}catch(e){}
+}
+tabs.forEach(a=>a.addEventListener('click',e=>{e.preventDefault();setPage(a.dataset.page)}));
+function fromHash(){
+  const id=location.hash.slice(1);
+  if(id==='prep'||SUBIDS.includes(id)){
+    setPage('prep',{keepScroll:true});
+    const el=SUBIDS.includes(id)?document.getElementById(id):null;
+    if(el)el.scrollIntoView();
+  }else setPage('trip',{keepScroll:true});
+}
+window.addEventListener('hashchange',fromHash);
+fromHash();
+const io=new IntersectionObserver(es=>{
+  es.forEach(e=>{
+    if(e.isIntersecting&&!$('#page-prep').hidden){
+      subs.forEach(a=>a.setAttribute('aria-current',a.dataset.s===e.target.id?'true':'false'));
+      const a=subs.find(a=>a.dataset.s===e.target.id);
+      if(a)a.scrollIntoView({inline:'center',block:'nearest'});
+    }
+  });
+},{rootMargin:'-35% 0px -60% 0px'});
+SUBIDS.forEach(id=>io.observe(document.getElementById(id)));
+
+/* trip in progress: shorter hero so today's plan is right there */
+if(DAYS.some(d=>d.date===new Date().toLocaleDateString('en-CA',{timeZone:'Asia/Tokyo'}))){
+  $('.hero').classList.add('compact');
+}
+
+/* ---- copy ---- */
+(function(){
+  function legacy(t){const x=document.createElement('textarea');x.value=t;x.setAttribute('readonly','');x.style.cssText='position:fixed;top:0;left:0;opacity:0';document.body.appendChild(x);x.select();x.setSelectionRange(0,t.length);let ok=false;try{ok=document.execCommand('copy')}catch(e){}x.remove();return ok}
+  async function copyText(t){
+    try{if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(t);return true}}catch(e){}
+    return legacy(t);
+  }
+  document.addEventListener('click',async e=>{
+    const b=e.target.closest('.copy');if(!b)return;
+    const t=b.dataset.from?(document.getElementById(b.dataset.from)||{}).value:b.dataset.q;
+    if(!t)return;
+    const ok=await copyText(t);
+    const cp=b.querySelector('.cp');const old=cp.dataset.old||cp.textContent;cp.dataset.old=old;
+    cp.textContent=ok?'已複製':'請長按選取';b.classList.toggle('done',ok);
+    clearTimeout(b._t);b._t=setTimeout(()=>{cp.textContent=old;b.classList.remove('done')},1600);
+  });
+})();
+</script>
+</body>
+</html>
